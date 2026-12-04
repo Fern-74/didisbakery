@@ -1,0 +1,605 @@
+/* DIDI'S BAKERY - HOJA DE ESTILOS PRINCIPAL */
+
+/* VARIABLES Y CONFIGURACIÓN GENERAL */
+
+:root {
+    /* Colores de trabajo inspirados en la identidad de Didi's Bakery */
+    --color-burgundy: #6f263d;
+    --color-burgundy-dark: #4e192b;
+    --color-brown: #4b342d;
+    --color-cream: #f8f1e7;
+    --color-lavender: #d9cde5;
+    --color-olive: #777b4b;
+    --color-white: #ffffff;
+    --color-text: #3e302c;
+    --color-gray: #786d67;
+
+    --form-r: 111;
+    --form-g: 38;
+    --form-b: 61;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: var(--color-text);
+    background-color: var(--color-cream);
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--color-burgundy-dark);
+    color: var(--color-white);
+}
+
+@media (min-width: 1025px) {
+    header {
+        flex-direction: row;
+        padding: 1rem 2rem;
+    }
+}
+
+
+/* BRAND SECTION */
+
+header .brand-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+}
+
+header .brand-section .hmb-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+    width: 44px;
+    height: 44px;
+    padding: 0.5rem;
+    margin-right: 0.25rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+header .brand-section .hmb-button div {
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--color-white);
+}
+
+header .brand-section img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: contain;
+    background-color: var(--color-cream);
+}
+
+header .brand-section h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+
+/* NAVEGACIÓN */
+
+header nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+header nav.hidden {
+    display: none;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header nav ul li {
+    width: 100%;
+}
+
+header nav ul li a {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #ffffff35;
+    color: var(--color-white);
+    text-align: center;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    color: var(--color-lavender);
+    background-color: var(--color-burgundy);
+}
+
+
+/* MENÚ TABLET Y DESKTOP */
+
+@media (min-width: 700px) {
+    header nav {
+        width: auto;
+    }
+
+    header nav.hidden {
+        display: flex;
+    }
+
+    header .brand-section .hmb-button {
+        display: none;
+    }
+
+    header nav ul {
+        flex-direction: row;
+        width: auto;
+    }
+
+    header nav ul li {
+        width: auto;
+    }
+
+    header nav ul li a {
+        padding: 0.75rem;
+        border-bottom: none;
+    }
+}
+
+
+/* CARRUSEL */
+
+.carrusel {
+    width: 100%;
+    overflow: hidden;
+}
+
+.carrusel .cinta {
+    display: flex;
+    width: 100%;
+    transition: transform 0.7s ease-in-out;
+}
+
+.carrusel .slide {
+    flex: 0 0 100%;
+    min-width: 100%;
+}
+
+
+/* HERO PANEL */
+
+.hero-panel {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    min-height: 550px;
+    overflow: hidden;
+}
+
+.hero-panel picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-panel img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* TARJETA DEL HERO */
+
+.hero-panel .hero-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90%;
+    max-width: 650px;
+    padding: 2.25rem;
+    transform: translate(-50%, -50%);
+    border: 1px solid #ffffff90;
+    border-radius: 8px;
+    background-color: rgba(248, 241, 231, 0.96);
+    box-shadow: 0 8px 30px #00000035;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 0.75rem;
+    color: var(--color-burgundy);
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hero-panel .hero-card h2 {
+    margin: 0 0 1rem;
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.7rem;
+    font-weight: normal;
+    line-height: 1.15;
+}
+
+.hero-panel .hero-card h2 span {
+    display: block;
+    color: var(--color-burgundy);
+    font-style: italic;
+}
+
+.hero-panel .hero-card p {
+    color: var(--color-brown);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+
+/* BOTONES DEL HERO */
+
+.hero-panel .hero-card a,
+.button-link {
+    display: inline-block;
+    margin: 0.5rem;
+    padding: 0.85rem 1.4rem;
+    border: 1px solid var(--color-burgundy);
+    border-radius: 3px;
+    background-color: var(--color-burgundy);
+    color: var(--color-white);
+    text-align: center;
+    text-decoration: none;
+}
+
+.hero-panel .hero-card a:hover,
+.button-link:hover {
+    transform: translateY(-3px);
+    background-color: var(--color-burgundy-dark);
+}
+
+
+/* RESPONSIVE HERO */
+
+@media (max-width: 700px) {
+    .hero-panel {
+        height: 75vh;
+        min-height: 530px;
+    }
+
+    .hero-panel .hero-card {
+        width: 92%;
+        padding: 1.5rem;
+    }
+
+    .hero-panel .hero-card h2 {
+        font-size: 1.9rem;
+    }
+
+    .hero-panel .hero-card p {
+        font-size: 0.95rem;
+    }
+
+    .hero-panel .hero-card a {
+        display: block;
+        margin: 0.75rem auto;
+    }
+}
+
+
+/* CONTENEDORES */
+
+.container {
+    max-width: 1120px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+.container h2 {
+    margin-top: 0;
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.container p {
+    line-height: 1.8;
+}
+
+.intro-section {
+    max-width: 850px;
+    text-align: center;
+}
+
+.intro-section .text-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    color: var(--color-burgundy);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.intro-section .text-link:hover {
+    color: var(--color-olive);
+}
+
+
+/* PRODUCTOS */
+
+.products-section {
+    text-align: center;
+}
+
+.products-section > p:not(.eyebrow) {
+    max-width: 700px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.card-holder {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+
+/* TARJETAS */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    overflow: hidden;
+    border: 1px solid #d9cfc5;
+    border-radius: 6px;
+    background-color: var(--color-white);
+    box-shadow: 0 4px 14px #4b342d12;
+    text-align: left;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #4b342d20;
+}
+
+.card .card-header {
+    height: 210px;
+    overflow: hidden;
+}
+
+.card .card-header img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card [data-role="card-body"] {
+    flex: 1;
+    padding: 1.25rem;
+}
+
+.card [data-role="card-footer"] {
+    padding: 0 1.25rem 1.25rem;
+}
+
+.card [data-role="card-body"].suggested,
+.card [data-role="card-footer"].suggested {
+    background-color: #eee6f2;
+}
+
+.card [data-role="card-body"] h3 {
+    margin: 0;
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    font-weight: normal;
+}
+
+.card [data-role="card-body"] p {
+    line-height: 1.7;
+}
+
+.card .product-category {
+    margin: 0 0 0.5rem;
+    color: var(--color-olive);
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.card [data-role="card-footer"] a {
+    display: inline-block;
+    padding: 0.7rem 1.1rem;
+    border-radius: 3px;
+    background-color: var(--color-burgundy);
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.card [data-role="card-footer"] a:hover {
+    background-color: var(--color-burgundy-dark);
+}
+
+
+/* MENSAJE DE MARCA */
+
+.brand-message {
+    padding: 3rem 0;
+    background-color: var(--color-lavender);
+    text-align: center;
+}
+
+.brand-message .container {
+    max-width: 850px;
+}
+
+.brand-message h2 {
+    margin-top: 0;
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.2rem;
+    font-weight: normal;
+}
+
+.brand-message p:not(.eyebrow) {
+    line-height: 1.8;
+}
+
+
+/* CONTACTO */
+
+.contact-section {
+    max-width: 850px;
+    text-align: center;
+}
+
+.contact-section .button-link {
+    margin-top: 1rem;
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 2rem;
+    padding: 2.5rem;
+    background-color: var(--color-burgundy-dark);
+    color: var(--color-white);
+}
+
+footer h3 {
+    color: var(--color-lavender);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+}
+
+footer ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+footer ul li {
+    margin: 0.6rem 0;
+}
+
+footer a {
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--color-lavender);
+}
+
+footer p {
+    line-height: 1.7;
+}
+
+.footer-brand img {
+    border-radius: 50%;
+    object-fit: contain;
+    background-color: var(--color-cream);
+}
+
+.footer-bottom {
+    flex-basis: 100%;
+    padding-top: 1rem;
+    border-top: 1px solid #ffffff35;
+    text-align: center;
+}
+
+
+/* RESPONSIVE GENERAL */
+
+@media (max-width: 700px) {
+    .container {
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+
+    .container h2 {
+        font-size: 1.7rem;
+    }
+
+    .brand-message h2 {
+        font-size: 1.8rem;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem 1.5rem;
+    }
+
+    .footer-bottom {
+        width: 100%;
+        text-align: left;
+    }
+}
+
+
+/* ACCESIBILIDAD: REDUCIR MOVIMIENTO */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}
