@@ -234,3 +234,144 @@
 .wa-flotante:hover {
     filter: brightness(0.93);
 }
+
+main .eyebrow {
+    font-family: "Kalam", cursive;
+    font-size: 1.15rem;
+    letter-spacing: 0.03em;
+    text-transform: none;
+}
+
+main h2 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+}
+
+main p {
+    font-family: "Questrial", Arial, sans-serif;
+}
+
+.channel h3,
+.faq summary {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+}
+
+.intro-section {
+    position: relative;
+    max-width: 850px;
+    margin-top: 0;
+    padding: 4rem 1.5rem 5rem;
+    background-color: var(--color-lavender);
+    box-shadow: 0 0 0 100vmax var(--color-lavender);
+    clip-path: inset(0 -100vmax);
+    text-align: center;
+}
+
+.intro-section::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: -100vmax;
+    width: calc(100% + 200vmax);
+    height: 14px;
+    background: repeating-linear-gradient(90deg,
+        var(--color-burgundy) 0 10px,
+        #d9c082 10px 14px,
+        var(--color-burgundy) 14px 22px,
+        #d9c082 22px 34px);
+}
+
+.intro-section h2 {
+    margin-bottom: 1rem;
+    color: var(--color-burgundy-dark);
+    font-size: 3.2rem;
+    line-height: 1.1;
+}
+
+.intro-section p:not(.eyebrow) {
+    max-width: 600px;
+    margin-right: auto;
+    margin-left: auto;
+    font-size: 1.15rem;
+}
+
+.intro-section .button-link {
+    margin-top: 1.25rem;
+    padding: 1rem 2rem;
+    border-color: #25d366;
+    background-color: #25d366;
+    color: #06301a;
+    font-weight: bold;
+}
+
+.intro-section .button-link:hover {
+    background-color: #25d366;
+    filter: brightness(0.93);
+}
+
+section[aria-label="Formas de contactarnos"] {
+    margin-top: 3rem;
+}
+
+.channel {
+    align-items: center;
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+.channel::before {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1rem;
+    border: 2px dotted var(--color-burgundy);
+    border-radius: 50%;
+    background-color: var(--color-cream);
+    font-size: 1.8rem;
+}
+
+.channel:nth-child(1)::before {
+    content: "🥐";
+}
+
+.channel:nth-child(2)::before {
+    content: "🎁";
+}
+
+.channel:nth-child(3)::before {
+    content: "🤝";
+}
+
+.contact-form {
+    border-top-color: var(--color-lavender);
+}
+
+@media (max-width: 700px) {
+    .intro-section {
+        padding: 3rem 1rem 4rem;
+    }
+
+    .intro-section h2 {
+        font-size: 2.2rem;
+    }
+}
+
+.container h2,
+.intro-section h2,
+.form-section h2,
+.faq h2 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+}
+
+header .brand-section h1,
+header nav ul li a {
+    font-family: "Fredoka", sans-serif;
+}
+
+header .brand-section h1 {
+    font-weight: 600;
+}
