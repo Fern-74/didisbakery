@@ -106,7 +106,7 @@
     display: none;
 }
 
-.post.abierto > .post-texto > .post-mas {
+.post.abierto>.post-texto>.post-mas {
     display: block;
 }
 
@@ -175,9 +175,8 @@ main .blog-hero h2 {
     left: 0;
     height: 14px;
     background: repeating-linear-gradient(90deg,
-        var(--color-burgundy) 0 10px,
-        #d9c082 10px 14px,
-        var(--color-burgundy) 14px 22px,
-        #d9c082 22px 34px);
+            var(--color-burgundy) 0 10px,
+            #d9c082 10px 14px,
+            var(--color-burgundy) 14px 22px,
+            #d9c082 22px 34px);
 }
-
