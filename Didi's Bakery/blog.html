@@ -7,7 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/grid.css">
-    <link rel="stylesheet" href="CSS/blog-contacto.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/blog.css"> 
     <script src="Javascripts/script.js" defer></script>
     <script src="Javascripts/whatsapp.js" defer></script>
     <script src="Javascripts/blog.js" defer></script>
@@ -36,12 +37,21 @@
     </header>
 
     <main>
-        <section class="container products-section">
+        <section class="portada">
             <p class="eyebrow">Historias y recetas</p>
-            <h2>Nuestro blog</h2>
-            <p>Rituales, sabores y personas detrás de cada pausa en Didis.</p>
-            <section class="card-holder" id="posts"></section>
+            <h1>Nuestro <em>blog</em></h1>
+            <p class="intro">Rituales, sabores y personas detrás de cada pausa en Didis.</p>
         </section>
+
+        <main class="contenedor">
+            <div class="tarjetas" id="posts"></div>
+
+            <div class="llamado">
+                <p class="eyebrow">¿Se te antojó algo?</p>
+                <h2>Haz tu pedido por <em>WhatsApp</em></h2>
+                <a class="wa-boton boton" data-mensaje="Hola Didis, quiero hacer un pedido.">Pedir por WhatsApp</a>
+            </div>
+        </main>
 
         <section class="brand-message">
             <div class="container">
