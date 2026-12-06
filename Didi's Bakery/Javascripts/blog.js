@@ -1,27 +1,35 @@
 var posts = [
     {
-        categoria: "Recetas",
+        categoria: "Detrás de cámaras",
+        fecha: "5 de diciembre, 2026",
+        titulo: "Un día en la panadería",
+        resumen: "Antes de que salga el sol, ya hay masa reposando y el horno encendido.",
+        texto: "Nuestro día empieza de madrugada. Primero se prepara el horno y se pesan los ingredientes, luego se amasa y se da forma al pan. Mientras se hornea, el aroma llena todo el lugar. Cuando sale la primera charola, revisamos cada pieza y la dejamos enfriar para que llegue fresca a tu mesa.",
+        imagen: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85"
+    },
+    {
+        categoria: "Detrás de cámaras",
+        fecha: "28 de noviembre, 2026",
+        titulo: "El tiempo que hace la diferencia: fermentación",
+        resumen: "Un buen pan no se apura: la masa necesita descansar.",
+        texto: "La fermentación es el secreto de un pan esponjoso y con sabor. Dejamos reposar la masa varias horas para que desarrolle aroma y una miga suave. Es un proceso lento, pero se nota en cada bocado.",
+        imagen: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=85"
+    },
+    {
+        categoria: "Detrás de cámaras",
         fecha: "20 de noviembre, 2026",
-        titulo: "El secreto de un buen cinnamon roll",
-        resumen: "Masa suave, canela fresca y paciencia: así los hacemos.",
-        texto: "Un buen roll empieza la noche anterior. Dejamos reposar la masa para que quede esponjosa y usamos canela recién molida. Se hornean hasta dorar y se glasean todavía tibios.",
-        imagen: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=640&q=85"
+        titulo: "Conoce al equipo de Didis",
+        resumen: "Las personas que hacen posible cada pedido.",
+        texto: "Didis es un trabajo en equipo. Hay quien se encarga de la masa y el horneado, quien decora y empaca con cuidado, y quien atiende tus mensajes y coordina las entregas. Cada persona pone su cariño para que tu pedido llegue como debe.",
+        imagen: "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=85"
     },
     {
-        categoria: "Comunidad",
-        fecha: "12 de noviembre, 2026",
-        titulo: "Café de productores hondureños",
-        resumen: "Conoce a las familias que cultivan el café que servimos.",
-        texto: "Trabajamos con productores locales porque creemos en una comunidad con impacto positivo. Pronto compartiremos sus historias aquí.",
-        imagen: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=640&q=85"
-    },
-    {
-        categoria: "Novedades",
-        fecha: "18 de octubre, 2026",
-        titulo: "Nuevo menú de temporada",
-        resumen: "Sabores nuevos con ingredientes de la región.",
-        texto: "Llega una carta pensada para compartir, con opciones de bakery, coffee y kitchen para cualquier hora del día. Pregunta por los rolls del mes.",
-        imagen: "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=640&q=85"
+        categoria: "Nuestra historia",
+        fecha: "10 de noviembre, 2026",
+        titulo: "Así nació Didis",
+        resumen: "Una idea sencilla: compartir algo rico y hacer una pausa.",
+        texto: "Didis nació en La Ceiba con las ganas de crear una panadería que acompañara los momentos cotidianos. Empezamos con pocos productos y mucho cariño, y desde entonces seguimos creciendo gracias a quienes nos eligen para compartir.",
+        imagen: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=85"
     }
 ];
 
