@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <title>Contacto | Didis</title>
     <meta charset="utf-8">
@@ -12,14 +11,11 @@
     <script src="Javascripts/whatsapp.js" defer></script>
     <script src="Javascripts/contacto.js" defer></script>
 </head>
-
 <body>
     <header>
         <div class="brand-section">
             <button class="hmb-button" type="button" aria-label="Abrir o cerrar el menú" aria-expanded="false">
-                <div></div>
-                <div></div>
-                <div></div>
+                <div></div><div></div><div></div>
             </button>
             <img src="Images/Logo.png" alt="Logo de Didis">
             <h1>Didis</h1>
@@ -35,78 +31,77 @@
         </nav>
     </header>
 
-    <section class="container intro-section">
-        <p class="eyebrow">Hablemos</p>
-        <h2>¿Se te antojó algo rico?</h2>
-        <p>Somos una marca en línea. Escríbenos por WhatsApp y te ayudamos con tu pedido, tu evento o tus dudas.</p>
-        <a class="button-link wa-boton" data-mensaje="Hola Didis, quiero hacer un pedido.">Escribir por WhatsApp</a>
-    </section>
+    <main>
+        <section class="container intro-section">
+            <p class="eyebrow">Hablemos</p>
+            <h2>¿Se te antojó algo rico?</h2>
+            <p>Somos una marca en línea. Escríbenos por WhatsApp y te ayudamos con tu pedido, tu evento o tus dudas.</p>
+            <a class="button-link wa-boton" data-mensaje="Hola Didis, quiero hacer un pedido.">Escribir por WhatsApp</a>
+        </section>
 
-    <section class="container" aria-label="Formas de contactarnos">
-        <div class="channels">
-            <a class="channel wa-boton" data-mensaje="Hola Didis, quiero hacer un pedido.">
-                <h3>Pedidos</h3>
-                <p>Rolls, panes y todo lo que sale del horno.</p>
-                <span class="go">Pedir ahora →</span>
-            </a>
-            <a class="channel wa-boton" data-mensaje="Hola Didis, quiero cotizar un pedido para un evento o regalo.">
-                <h3>Eventos y regalos</h3>
-                <p>Detalles para celebrar y compartir.</p>
-                <span class="go">Cotizar →</span>
-            </a>
-            <a class="channel wa-boton" data-mensaje="Hola Didis, me gustaría colaborar con ustedes.">
-                <h3>Colaboraciones</h3>
-                <p>Productores locales y trabajo en equipo.</p>
-                <span class="go">Escribirnos →</span>
-            </a>
-        </div>
-    </section>
+        <section class="container" aria-label="Formas de contactarnos">
+            <div class="channels">
+                <a class="channel wa-boton" data-mensaje="Hola Didis, quiero hacer un pedido.">
+                    <h3>Pedidos</h3>
+                    <p>Rolls, panes y todo lo que sale del horno.</p>
+                    <span class="go">Pedir ahora →</span>
+                </a>
+                <a class="channel wa-boton" data-mensaje="Hola Didis, quiero cotizar un pedido para un evento o regalo.">
+                    <h3>Eventos y regalos</h3>
+                    <p>Detalles para celebrar y compartir.</p>
+                    <span class="go">Cotizar →</span>
+                </a>
+                <a class="channel wa-boton" data-mensaje="Hola Didis, me gustaría colaborar con ustedes.">
+                    <h3>Colaboraciones</h3>
+                    <p>Productores locales y trabajo en equipo.</p>
+                    <span class="go">Escribirnos →</span>
+                </a>
+            </div>
+        </section>
 
-    <section class="container form-section" id="formulario">
-        <p class="eyebrow">Déjanos un mensaje</p>
-        <h2>Cuéntanos qué necesitas</h2>
-        <p>Llena el formulario y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+        <section class="container form-section" id="formulario">
+            <p class="eyebrow">Déjanos un mensaje</p>
+            <h2>Cuéntanos qué necesitas</h2>
+            <p>Llena el formulario y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
 
-        <form id="form" class="contact-form" novalidate>
-            <label>Nombre
-                <input id="nombre" type="text" placeholder="¿Cómo te llamas?">
-                <span class="error" id="e-nombre"></span>
-            </label>
+            <form id="form" class="contact-form" novalidate>
+                <label>Nombre
+                    <input id="nombre" type="text" placeholder="¿Cómo te llamas?">
+                    <span class="error" id="e-nombre"></span>
+                </label>
+                <label>Motivo
+                    <select id="motivo">
+                        <option>Quiero hacer un pedido</option>
+                        <option>Tengo una pregunta</option>
+                        <option>Pedido para un evento o regalo</option>
+                        <option>Quiero trabajar con ustedes</option>
+                    </select>
+                </label>
+                <label>Mensaje
+                    <textarea id="mensaje" rows="4" placeholder="Escribe aquí tu mensaje"></textarea>
+                    <span class="error" id="e-mensaje"></span>
+                </label>
+                <button type="submit">Enviar por WhatsApp</button>
+                <p class="nota">Al enviar se abrirá WhatsApp con tu mensaje listo.</p>
+            </form>
+        </section>
 
-            <label>Motivo
-                <select id="motivo">
-                    <option>Quiero hacer un pedido</option>
-                    <option>Tengo una pregunta</option>
-                    <option>Pedido para un evento o regalo</option>
-                    <option>Quiero trabajar con ustedes</option>
-                </select>
-            </label>
-            <label>Mensaje
-                <textarea id="mensaje" rows="4" placeholder="Escribe aquí tu mensaje"></textarea>
-                <span class="error" id="e-mensaje"></span>
-            </label>
-            <button type="submit">Enviar por WhatsApp</button>
-            <p class="nota">Al enviar se abrirá WhatsApp con tu mensaje listo.</p>
-        </form>
-    </section>
-
-    <section class="container faq">
-        <p class="eyebrow">Dudas comunes</p>
-        <h2>Preguntas frecuentes</h2>
-        <details>
-            <summary>¿Cómo hago mi pedido?</summary>
-            <p>Escríbenos por WhatsApp con lo que quieres y para cuándo lo necesitas. Te confirmamos disponibilidad y
-                detalles.</p>
-        </details>
-        <details>
-            <summary>¿Hacen entregas?</summary>
-            <p>Cuéntanos tu zona al escribirnos y te decimos cómo coordinamos la entrega.</p>
-        </details>
-        <details>
-            <summary>¿Con cuánta anticipación debo pedir?</summary>
-            <p>Para pedidos grandes o eventos, entre más pronto mejor. Escríbenos y lo revisamos juntos.</p>
-        </details>
-    </section>
+        <section class="container faq">
+            <p class="eyebrow">Dudas comunes</p>
+            <h2>Preguntas frecuentes</h2>
+            <details>
+                <summary>¿Cómo hago mi pedido?</summary>
+                <p>Escríbenos por WhatsApp con lo que quieres y para cuándo lo necesitas. Te confirmamos disponibilidad y detalles.</p>
+            </details>
+            <details>
+                <summary>¿Hacen entregas?</summary>
+                <p>Cuéntanos tu zona al escribirnos y te decimos cómo coordinamos la entrega.</p>
+            </details>
+            <details>
+                <summary>¿Con cuánta anticipación debo pedir?</summary>
+                <p>Para pedidos grandes o eventos, entre más pronto mejor. Escríbenos y lo revisamos juntos.</p>
+            </details>
+        </section>
     </main>
 
     <footer>
@@ -129,5 +124,4 @@
         </div>
     </footer>
 </body>
-
 </html>
