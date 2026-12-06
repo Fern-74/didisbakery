@@ -8,7 +8,9 @@
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/grid.css">
     <link rel="stylesheet" href="CSS/blog.css">
-    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Questrial&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Kalam:wght@400&family=Questrial&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -137,11 +139,6 @@
     </footer>
 
     <script>
-        // Menú hamburguesa
-        document.querySelector('.hmb-button').addEventListener('click', function () {
-            document.querySelector('header nav').classList.toggle('hidden');
-        });
-
         document.querySelectorAll('.post button').forEach(function (boton) {
             boton.addEventListener('click', function () {
                 var post = boton.closest('.post');
@@ -150,6 +147,8 @@
             });
         });
     </script>
+
+</body>
 
 </body>
 
