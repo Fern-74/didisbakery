@@ -1,4 +1,4 @@
-var WHATSAPP = "50496146866";
+var WHATSAPP = "50488863774";
 
 function linkWhatsapp(texto) {
 return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
