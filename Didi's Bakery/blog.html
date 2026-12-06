@@ -2,22 +2,19 @@
 <html lang="es">
 
 <head>
-    <title>Blog | Didis</title>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Didis</title>
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/grid.css">
-    <link rel="stylesheet" href="css/estilos.css">
-    <link rel="stylesheet" href="css/blog.css"> 
-    <script src="Javascripts/script.js" defer></script>
-    <script src="Javascripts/whatsapp.js" defer></script>
-    <script src="Javascripts/blog.js" defer></script>
+    <link rel="stylesheet" href="CSS/blog.css">
 </head>
 
 <body>
+
     <header>
         <div class="brand-section">
-            <button class="hmb-button" type="button" aria-label="Abrir o cerrar el menú" aria-expanded="false">
+            <button class="hmb-button" type="button" aria-label="Abrir menú">
                 <div></div>
                 <div></div>
                 <div></div>
@@ -25,11 +22,12 @@
             <img src="Images/Logo.png" alt="Logo de Didis">
             <h1>Didis</h1>
         </div>
+
         <nav class="hidden">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="index.html#productos">Productos</a></li>
-                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="blog.html">Blog</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
@@ -37,51 +35,80 @@
     </header>
 
     <main>
-        <section class="portada">
+
+        <section class="blog-hero">
             <p class="eyebrow">Historias y recetas</p>
-            <h1>Nuestro <em>blog</em></h1>
-            <p class="intro">Rituales, sabores y personas detrás de cada pausa en Didis.</p>
+            <h2>Nuestro <em>blog</em></h2>
+            <p>Rituales, sabores y personas detrás de cada pausa en Didis.</p>
         </section>
 
-        <main class="contenedor">
-            <div class="tarjetas" id="posts"></div>
+        <section class="blog-list">
 
-            <div class="llamado">
-                <p class="eyebrow">¿Se te antojó algo?</p>
-                <h2>Haz tu pedido por <em>WhatsApp</em></h2>
-                <a class="wa-boton boton" data-mensaje="Hola Didis, quiero hacer un pedido.">Pedir por WhatsApp</a>
-            </div>
-        </main>
+            <article class="post post-destacado">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?fm=jpg&q=60&w=900&auto=format&fit=crop" alt="Magdalena horneada">
+                <div class="post-texto">
+                    <span class="post-categoria">Detrás de cámaras</span>
+                    <h3>Un día en la panadería</h3>
+                    <p class="post-fecha">5 de diciembre, 2026</p>
+                    <p>Antes de que salga el sol, ya hay masa reposando y el horno encendido.</p>
+                    <div class="post-mas">
+                        <p>Nuestro día empieza de madrugada. Primero se prepara el horno y se pesan los ingredientes,
+                            luego se amasa y se da forma al pan. Mientras se hornea, el aroma llena todo el lugar.
+                            Cuando sale la primera charola, revisamos cada pieza y la dejamos enfriar para que llegue
+                            fresca a tu mesa.</p>
+                    </div>
+                    <button type="button">Leer más</button>
+                </div>
+            </article>
 
-        <section class="brand-message">
-            <div class="container">
-                <p class="eyebrow">¿Se te antojó algo?</p>
-                <h2>Haz tu pedido por WhatsApp</h2>
-                <a class="button-link wa-boton" data-mensaje="Hola Didis, quiero hacer un pedido.">Pedir por
-                    WhatsApp</a>
-            </div>
+
         </section>
+
+        <section class="llamado">
+            <p class="eyebrow">¿Tienes un antojo?</p>
+            <h2>Escríbenos y <em>encarga tu pedido</em></h2>
+            <a class="button-link" href="https://wa.me/504XXXXXXXX">Escribir por WhatsApp</a>
+        </section>
+
     </main>
 
     <footer>
         <div class="footer-brand">
-            <img src="Images/Logo.png" alt="Logo de Didis" width="80">
-            <h3>Didis</h3>
-            <p>Hecho con cariño, para compartir.</p>
+            <img src="imgs/logo.png" alt="Logo de Didis" width="80" height="80">
+            <p>Pan y repostería artesanal.</p>
         </div>
+
         <div>
-            <h3>Enlaces rápidos</h3>
+            <h3>Menú</h3>
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="index.html#productos">Productos</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="blog.html">Blog</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </div>
+
         <div class="footer-bottom">
-            <p>Copyright &copy; 2026 Didis. Todos los derechos reservados.</p>
+            <p>© 2026 Didis. Todos los derechos reservados.</p>
         </div>
     </footer>
+
+    <script>
+        // Menú hamburguesa
+        document.querySelector('.hmb-button').addEventListener('click', function () {
+            document.querySelector('header nav').classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.post button').forEach(function (boton) {
+            boton.addEventListener('click', function () {
+                var post = boton.closest('.post');
+                var abierto = post.classList.toggle('abierto');
+                boton.textContent = abierto ? 'Leer menos' : 'Leer más';
+            });
+        });
+    </script>
+
 </body>
 
 </html>
