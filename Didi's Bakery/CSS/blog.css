@@ -139,6 +139,13 @@
     text-transform: none;
 }
 
+main .blog-hero h2 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
 .blog-hero h2 {
     font-family: "Fredoka", sans-serif;
     font-size: 3.2rem;
@@ -154,3 +161,6 @@
     font-family: "Questrial", Arial, sans-serif;
     font-size: 1.15rem;
 }
+
+
+
