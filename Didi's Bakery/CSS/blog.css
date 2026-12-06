@@ -1,5 +1,4 @@
 /* DIDI'S BAKERY - BLOG (DISEÑO TIPO REVISTA) */
-/* Va después de la hoja principal: usa sus variables, header, menú y footer */
 
 .blog-hero {
     padding: 3rem 1.5rem;
@@ -107,7 +106,7 @@
     display: none;
 }
 
-.post.abierto .post-mas {
+.post.abierto > .post-texto > .post-mas {
     display: block;
 }
 
@@ -127,4 +126,8 @@
 .post button:hover {
     transform: translateY(-3px);
     background: var(--color-burgundy-dark);
+}
+
+.blog-list:has(.post.abierto) .post:not(.abierto) {
+    align-self: start;
 }
