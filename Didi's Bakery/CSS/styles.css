@@ -98,11 +98,16 @@ header .brand-section .hmb-button div {
 }
 
 header .brand-section img {
-    width: 60px;
+    border-radius: 0;
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+header img {
+    width: 100px;
     height: 60px;
-    border-radius: 50%;
     object-fit: contain;
-    background-color: var(--color-cream);
 }
 
 header .brand-section h1 {
@@ -603,3 +608,4 @@ footer p {
         transition: none !important;
     }
 }
+
