@@ -162,5 +162,22 @@ main .blog-hero h2 {
     font-size: 1.15rem;
 }
 
+.blog-hero {
+    position: relative;
+    padding-bottom: 4rem;
+}
 
+.blog-hero::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 14px;
+    background: repeating-linear-gradient(90deg,
+        var(--color-burgundy) 0 10px,
+        #d9c082 10px 14px,
+        var(--color-burgundy) 14px 22px,
+        #d9c082 22px 34px);
+}
 
