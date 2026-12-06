@@ -74,3 +74,27 @@
     color: var(--color-gray);
     font-size: 0.9rem;
 }
+
+/* PREGUNTAS FRECUENTES */
+
+.faq {
+    max-width: 760px;
+    text-align: center;
+}
+
+.faq details {
+    padding: 1rem 0.25rem;
+    border-bottom: 1px solid #d9cfc5;
+    text-align: left;
+}
+
+.faq summary {
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    cursor: pointer;
+}
+
+.faq details p {
+    margin: 0.75rem 0 0;
+}
