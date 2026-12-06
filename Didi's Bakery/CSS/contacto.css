@@ -1,0 +1,72 @@
+/* DIDI'S BAKERY - ESTILOS DE BLOG Y CONTACTO */
+/* FORMULARIO */
+
+:root {
+    --warm-cream: #d9c082;
+    --vino-oscuro: #3b0f25;
+    --crema: #FAF3EA;
+    --tarjeta: #F5EDE1;
+    --texto: #3a2a2e;
+    --linea: #dccdb8;
+    --olive-green: #636b2f;
+    --cofe-brown: #8f5e36;
+    --lavander: #9f71ea;
+    --vino: #4F1632;
+    --wa: #25D366;
+    --titulo: Georgia, "Times New Roman", serif;
+    --cuerpo: "Helvetica Neue", Arial, sans-serif;
+    --firma: Georgia, "Times New Roman", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--crema);
+    color: var(--texto);
+    font-family: var(--cuerpo);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.portada {
+    text-align: center;
+    padding: 60px 20px 34px;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    font-family: var(--cuerpo);
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    font-size: .85rem;
+    font-weight: 600;
+    color: var(--cofe-brown);
+    margin: 0 0 12px;
+}
+
+h1,
+h2 {
+    font-family: var(--titulo);
+    font-weight: 400;
+    color: var(--vino);
+    line-height: 1.15;
+    margin: 0 0 14px;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+}
+
+h2 {
+    font-size: clamp(1.4rem, 4vw, 2rem);
+}
+
+h1 em,
+h2 em {
+    font-style: italic;
+    color: var(--cofe-brown);
+}
