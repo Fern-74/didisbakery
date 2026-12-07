@@ -132,36 +132,6 @@
     align-self: start;
 }
 
-.blog-hero .eyebrow {
-    font-family: "Kalam", cursive;
-    font-size: 1.2rem;
-    letter-spacing: 0.03em;
-    text-transform: none;
-}
-
-main .blog-hero h2 {
-    font-family: "Fredoka", sans-serif;
-    font-weight: 600;
-    text-transform: none;
-    letter-spacing: normal;
-}
-
-.blog-hero h2 {
-    font-family: "Fredoka", sans-serif;
-    font-size: 3.2rem;
-    font-weight: 600;
-}
-
-.blog-hero h2 em {
-    font-style: normal;
-    color: var(--color-burgundy);
-}
-
-.blog-hero p:not(.eyebrow) {
-    font-family: "Questrial", Arial, sans-serif;
-    font-size: 1.15rem;
-}
-
 .blog-hero {
     position: relative;
     padding-bottom: 1rem;
