@@ -602,4 +602,101 @@ footer p {
     *::after {
         transition: none !important;
     }
+} 
+
+/* GALERÍA DE FOTOS */
+.gallery-section {
+    text-align: center;
+}
+
+.gallery-section .carrusel {
+    position: relative;
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    border-radius: 8px;
+    box-shadow: 0 8px 30px #00000025;
+}
+
+.gallery-section .slide {
+    margin: 0;
+}
+
+.gallery-section .slide img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    background-color: var(--color-cream);
+}
+
+.gallery-section .slide figcaption {
+    padding: 0.75rem 1rem;
+    background-color: var(--color-white);
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+}
+
+/* Botones de los lados */
+.gallery-section .carrusel-btn {
+    position: absolute;
+    top: 210px;
+    width: 46px;
+    height: 90px;
+    transform: translateY(-50%);
+    border: none;
+    background-color: var(--color-burgundy);
+    color: var(--color-white);
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.gallery-section .carrusel-btn:hover,
+.gallery-section .carrusel-btn:focus-visible {
+    background-color: var(--color-burgundy-dark);
+}
+
+.gallery-section .carrusel-prev {
+    left: 0;
+    border-radius: 0 6px 6px 0;
+}
+
+.gallery-section .carrusel-next {
+    right: 0;
+    border-radius: 6px 0 0 6px;
+}
+
+/* Puntos de abajo */
+.gallery-section .carrusel-puntos {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.9rem;
+    background-color: var(--color-white);
+}
+
+.gallery-section .carrusel-puntos button {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    border: 2px solid var(--color-burgundy);
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.gallery-section .carrusel-puntos button.activo {
+    background-color: var(--color-burgundy);
+}
+
+@media (min-width: 700px) {
+    .gallery-section .slide img {
+        height: 520px;
+    }
+
+    .gallery-section .carrusel-btn {
+        top: 260px;
+    }
 }
