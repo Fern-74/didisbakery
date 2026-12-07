@@ -235,21 +235,6 @@
     filter: brightness(0.93);
 }
 
-main .eyebrow {
-    font-family: "Kalam", cursive;
-    font-size: 1.15rem;
-    letter-spacing: 0.03em;
-    text-transform: none;
-}
-
-main h2 {
-    font-family: "Fredoka", sans-serif;
-    font-weight: 600;
-}
-
-main p {
-    font-family: "Questrial", Arial, sans-serif;
-}
 
 .channel h3,
 .faq summary {
@@ -343,10 +328,4 @@ section[aria-label="Formas de contactarnos"] {
     }
 }
 
-.container h2,
-.intro-section h2,
-.form-section h2,
-.faq h2 {
-    font-family: "Fredoka", sans-serif;
-    font-weight: 600;
-}
+
