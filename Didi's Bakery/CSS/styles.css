@@ -961,6 +961,36 @@ section[aria-label="Formas de contactarnos"] {
     }
 }
 
+/* ACERCA DE NOSOTROS */
+.about-images .row > div,
+.about-purpose .row > div {
+    padding: 0.75rem;
+}
+
+.about-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    overflow: hidden;
+    border: 2px dashed var(--color-burgundy);
+    border-radius: 6px;
+    background-color: var(--color-lavender);
+    color: var(--color-burgundy-dark);
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (min-width: 1025px) {
+    .about-image {
+        height: 350px;
+    }
+}
 @media (min-width: 950px) {
     .blog-list {
         grid-template-columns: repeat(3, 1fr);
