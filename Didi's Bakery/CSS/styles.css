@@ -1035,13 +1035,11 @@ section[aria-label="Formas de contactarnos"] {
 
 .intro-section {
     max-width: 900px;
-    margin: 3rem auto;
     padding: 2rem 1.5rem;
     text-align: center;
 }
 
 .intro-section h2 {
-    margin-bottom: 1.5rem;
     line-height: 1.25;
 }
 
@@ -1289,4 +1287,34 @@ section[aria-label="Formas de contactarnos"] {
     .menu-category h2 {
         font-size: 1.35rem;
     }
+}
+
+
+.events-section {
+    text-align: center;
+}
+
+.events-section .row > div {
+    display: flex;
+    padding: 0.75rem;
+}
+
+.events-section .event-card {
+    width: 100%;
+    text-align: left;
+}
+
+.events-section .event-card h3 {
+    margin-top: 0;
+
+    color: var(--color-burgundy-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+.events-section .event-card p {
+    margin-bottom: 0;
+    color: var(--color-brown);
+    line-height: 1.8;
 }
