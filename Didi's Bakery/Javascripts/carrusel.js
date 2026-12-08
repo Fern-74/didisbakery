@@ -9,7 +9,6 @@ document.addEventListener("DOMContentLoaded", function () {
     let indiceActual = 0;
     let temporizador = null;
 
-    // Controles opcionales (solo existen en la galería de fotos)
     const btnPrev = carrusel.querySelector(".carrusel-prev");
     const btnNext = carrusel.querySelector(".carrusel-next");
     const contenedorPuntos = carrusel.querySelector(".carrusel-puntos");
@@ -35,7 +34,6 @@ document.addEventListener("DOMContentLoaded", function () {
         iniciarAuto();
     }
 
-    // Puntos de abajo: uno por cada slide
     if (contenedorPuntos) {
         puntos = slides.map(function (slide, i) {
             const punto = document.createElement("button");
@@ -50,7 +48,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Botones de los lados
     if (btnPrev) {
         btnPrev.addEventListener("click", function () {
             mostrarSlide(indiceActual - 1);
