@@ -1188,3 +1188,105 @@ section[aria-label="Formas de contactarnos"] {
         top: 275px;
     }
 }
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 40px 5%;
+    align-items: stretch;
+}
+
+.menu-category {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 25px;
+    background-color: #fffaf5;
+    border: 1px solid #e8c8ce;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(82, 27, 45, 0.08);
+    scroll-margin-top: 30px;
+}
+
+.menu-category h2 {
+    margin: 0 0 20px;
+    padding-bottom: 12px;
+    color: #521b2d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    text-align: center;
+    border-bottom: 2px solid #e8c8ce;
+}
+
+.menu-products {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu-item {
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.menu-item h3 {
+    margin: 0 0 8px;
+    color: #70283e;
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+.menu-item p {
+    margin: 0;
+    color: #59494b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.menu-item ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.menu-item li {
+    color: #59494b;
+    line-height: 1.7;
+}
+
+.menu-extra {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8e8e9;
+    border-radius: 8px;
+}
+
+@media (max-width: 1000px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        padding: 30px 4%;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        padding: 25px 1rem;
+    }
+
+    .menu-category {
+        padding: 20px;
+    }
+
+    .menu-category h2 {
+        font-size: 1.35rem;
+    }
+}
