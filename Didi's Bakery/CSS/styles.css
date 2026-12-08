@@ -1033,6 +1033,31 @@ section[aria-label="Formas de contactarnos"] {
     align-self: start;
 }
 
+/* ORGANIZAR EL TEXTO DE BIENVENIDA */
+.intro-section {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+.intro-section h2 {
+    margin-bottom: 1.5rem;
+    line-height: 1.25;
+}
+
+.intro-section > p:not(.eyebrow) {
+    max-width: 700px;
+    margin: 0 auto 1rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.intro-section .eyebrow {
+    margin-bottom: 0.5rem;
+}
+
 .gallery-section {
     text-align: center;
 }
